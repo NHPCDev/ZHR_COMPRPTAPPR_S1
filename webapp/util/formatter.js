@@ -181,6 +181,12 @@ sap.ui.define([
 
                 case "T":
                     return "Returned";
+                
+                case "V":
+                    return "Returned by Company Secreteriat";
+
+                case "P":
+                    return "Accepted";
 
                 case "W":
                     return "New";
@@ -208,6 +214,7 @@ sap.ui.define([
                     return "Information";
 
                 case "A":
+                case "P":
                     return "Success";
 
                 case "N":
@@ -220,6 +227,7 @@ sap.ui.define([
                     return "Error";
 
                 case "T":
+                case "V":
                     return "Warning";
 
                 case "N":

@@ -195,28 +195,28 @@
             <OverflowToolbar id="idAprTlbFooter" >
 
                 <ToolbarSpacer id="idAprTlbSpcrFooter" />
-
+                <!--Start of Change: 24.11.2026: DEL_T_VIMANE :Approve Compliance Report Points: Approval Buttons Visibility-->
                 <Button
                     id="idRecommendBtn"
                     text="{i18n>RecommendBtnText}"
                     icon="sap-icon://accept"
-                    type="Success"
+                    type="Critical"
                     press="onActionBtnPress"
-                    visible="{= ${viewModel>/Header/Status} === 'U' }" />
+                    visible="{= ${viewModel>/Header/Status} === 'U' &amp;&amp; ${viewModel>/Header/RECOMMENDED_FLAG} !== ''}" />
                 <Button
                     id="idAuthorizeBtn"
                     text="{i18n>AuthorizeBtnText}"
                     icon="sap-icon://accept"
                     type="Success"
                     press="onActionBtnPress"
-                    visible="{= ${viewModel>/Header/Status} === 'A' }" />
+                    visible="{= ${viewModel>/Header/Status} === 'A' &amp;&amp; ${viewModel>/Header/AUTHORIZED_FLAG} !== ''}" />
                 <Button
                     id="idApproveBtn"
                     text="{i18n>ApproveBtnText}"
                     icon="sap-icon://accept"
-                    type="Success"
+                    type="Accept"
                     press="onActionBtnPress"
-                    visible="{= ${viewModel>/Header/Status} === 'N' }" />
+                    visible="{= ${viewModel>/Header/Status} === 'N' &amp;&amp; ${viewModel>/Header/APPROVER_FLAG} !== ''}" />
 
                 <Button
                     id="idReturnBtn"
@@ -228,10 +228,11 @@
                 <Button
                     id="idRejectBtn"
                     text="{i18n>RejectBtnText}"
-                    icon="sap-icon://undo"
+                    icon="sap-icon://decline"
                     type="Reject"
                     press="onActionBtnPress"
                     visible="{= ${viewModel>/Header/Status} === 'A' }" />
+                <!--End of Change: 24.11.2026: DEL_T_VIMANE :Approve Compliance Report Points: Approval Buttons Visibility-->
             </OverflowToolbar>
         </footer>
 

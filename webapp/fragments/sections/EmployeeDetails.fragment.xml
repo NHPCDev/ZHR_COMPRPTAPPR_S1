@@ -14,6 +14,11 @@
 				<!-- <Input value="{path:'viewModel>/PMSNonERPDetail/EMP_ID',formatter:'.formatter.formatPreccedingZero'}" editable="false" /> -->
 				<Input id="idAprInputEmp2" value="{viewModel>Pernr}" editable="false" />
 
+				<!--Start of Change: 03.12.2026: DEL_T_VIMANE : Shift company id to header-->
+				<Label id="idAprEmpDetailLbl07" text="{i18n>companyIdLabel}" />
+				<Input id="idAprInputEmp7" value="{viewModel>/Header/CompanyId}" editable="false" />
+                <!--End of Change: 03.12.2026: DEL_T_VIMANE : Shift company id to header-->
+
 				<Label id="idAprEmpDetailLbl03" text="{i18n>EmployeeDesignationLabel}" />
 				<Input id="idAprInputEmp3" value="{viewModel>PositionText}" editable="false" />
 
@@ -21,10 +26,10 @@
 				<core:Title id="idAprEmpDtltitle2" text=""/>
 
 				<Label id="idAprEmpDetailLbl04" text="{i18n>EmployeeDepartmentLabel}" />
-				<Input id="idAprInputEmp4" value="{viewModel>Department}" editable="false" />
+				<Input id="idAprInputEmp4" value="{viewModel>/Header/DivisionId} - {viewModel>Department}" editable="false" />
 
                 <Label id="idAprEmpDetailLbl05" text="{i18n>EmployeeLocationLabel}" />
-				<Input id="idAprInputEmp5" value="{viewModel>Location}" editable="false" />
+				<Input id="idAprInputEmp5" value="{viewModel>LocationId} - {viewModel>Location}" editable="false" />
 
 				<Label id="idAprEmpDetailLbl06" text="{i18n>EmployeeCategoryLabel}" />
 				<Input id="idAprInputEmp6" value="{viewModel>Category}" editable="false" />

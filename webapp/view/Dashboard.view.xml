@@ -318,8 +318,7 @@
                                 />
                                 <ObjectStatus id="idAprCellValDash12"
                                     text="{
-                                        path:'Status',
-                                        formatter: '.formatter.formatStatusText'
+                                        path:'StatusDesc'
                                     }"
                                     class="statusBoldText"
                                     state="{

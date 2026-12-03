@@ -80,6 +80,9 @@ sap.ui.define([
                             PositionText: oEmployee.PositionText,
                             Department: oEmployee.Department,
                             Location: oEmployee.Location,
+                            //Start of Change: 03.12.2026: DEL_T_VIMANE : Add Location Code
+                            LocationId: oHeader.LocationId,
+                            //End of Change: 03.12.2026: DEL_T_VIMANE : Add Location Code
                             Category: oEmployee.Category,
                         });
 
